@@ -100,7 +100,7 @@ This is intentionally simple and auditable. At larger scale, replace it with emb
 
 ## Tests
 ```bash
-pytest -v
+python -m pytest -v
 ```
 The tests cover registration validation, authenticated posting, relevance routing, notifications and comments.
 
